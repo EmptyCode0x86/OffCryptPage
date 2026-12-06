@@ -9,7 +9,7 @@
     <meta name="description"
         content="Screen Lock Builder Premium changelog - Track the latest updates, improvements, and new features for the premium Windows screen locker builder.">
     <meta name="author" content="OffCrypt">
-    <meta name="last-modified" content="2026-10-25">
+    <meta name="last-modified" content="2026-12-06">
     <meta name="robots" content="noindex, follow">
 
     <!-- Security Headers -->
@@ -88,9 +88,9 @@
         },
         "releaseNotes": {
             "@type": "TechArticle",
-            "headline": "Screen Lock Builder Premium 2.2 - Modern UI Redesign and Telegram Control",
-            "datePublished": "2026-10-25",
-            "dateModified": "2026-10-25",
+            "headline": "Screen Lock Builder Premium 2.3 - Startup, Build Screen and Icon Fixes",
+            "datePublished": "2026-12-06",
+            "dateModified": "2026-12-06",
             "url": "https://www.dev-offcode.com/screen-lock/changelog-premium.html"
         }
     }
@@ -267,13 +267,70 @@
                             builder. Stay informed about the latest developments in Screen Lock Builder Premium's
                             journey to provide the most advanced and secure screen locking solution for Windows.</p>
 
-                        <p><strong>Latest Release:</strong> The October 25, 2026 update (Version 2.2) is a big one: a
-                            completely redesigned, modern look for the whole Builder, a new Telegram Connection tab that
-                            lets you lock and unlock remotely, a much more reliable file locker, lifetime licensing,
-                            one-click download of the latest version, and many smaller improvements and fixes.</p>
+                        <p><strong>Latest Release:</strong> The December 6, 2026 update (Version 2.3) focuses on
+                            reliability and a simpler setup. Creating a lock no longer freezes the Builder, startup
+                            options actually open the lock after Windows starts, the random icon option works again, and
+                            you no longer need extra buttons to save the password or screen text. Version 2.2 is still
+                            listed below if you want to read about the redesign and Telegram control.</p>
                     </div>
 
                     <div class="changelog-wrapper">
+                        <!-- Version 2.3: Startup, build screen and icon fixes -->
+                        <div class="changelog-entry">
+                            <div class="changelog-version">
+                                <span class="version-tag">Update</span>
+                                <span class="version-number">Version: 2.3</span>
+                                <span class="version-date">December 6, 2026</span>
+                            </div>
+                            <div class="changelog-changes">
+                                <h3><span class="at-icon at-icon--lock" aria-hidden="true"></span> Smoother Builds, Working Startups &amp; Random Icons</h3>
+
+                                <h4>Builder No Longer Freezes When You Create a Lock</h4>
+                                <ul>
+                                    <li>Fixed a freeze that could happen while the Builder was creating the lock file.
+                                        The window could stop responding until the file was finished.</li>
+                                    <li>There is now a loading screen while the lock is being created, so you can see
+                                        that the Builder is still working and nothing has crashed.</li>
+                                </ul>
+
+                                <h4>Startup Options Work Again</h4>
+                                <ul>
+                                    <li>Normal auto-startup, Service startup, and Startup in Safe Mode have all been
+                                        fixed. The lock now opens after Windows starts, not only when you run it
+                                        yourself.</li>
+                                    <li>Service startup used to install correctly but the lock screen never appeared
+                                        after a restart. It now waits until you have logged in, then opens the lock on
+                                        your desktop.</li>
+                                    <li>Unlocking and restarting the computer quickly no longer leaves the lock off.
+                                        After a reboot the lock comes back as it should.</li>
+                                    <li>Startup in Safe Mode still starts with Windows even if someone boots into Safe
+                                        Mode.</li>
+                                </ul>
+
+                                <h4>Random Icon Option Fixed</h4>
+                                <ul>
+                                    <li>The random icon choice for the lock file you create works again. You can let the
+                                        Builder pick a random modern icon, choose your own, or keep the default.</li>
+                                </ul>
+
+                                <h4>Easier Password and Screen Text</h4>
+                                <ul>
+                                    <li>The extra &ldquo;Set password&rdquo; and &ldquo;Set screen text&rdquo; buttons
+                                        are gone from the Lock screen and Lock files tabs. Type the password and the
+                                        on-screen message, then create the lock. You do not need extra steps to apply
+                                        them.</li>
+                                    <li>The unlock password is still encrypted when the lock is created, the same way as
+                                        before. Nobody can read it as ordinary text from the finished file.</li>
+                                    <li>You now confirm the password by typing it a second time. If the two fields do
+                                        not match, a short warning appears and the lock is not created until they match.
+                                        This helps stop a mistyped password from locking you out.</li>
+                                    <li>If you leave the screen text empty, the lock uses a simple default message
+                                        (&ldquo;System Locked&rdquo; on the screen lock, &ldquo;FILE LOCKED&rdquo; on
+                                        the file locker).</li>
+                                </ul>
+                            </div>
+                        </div>
+
                         <!-- Version 2.2: Modern UI Redesign and Telegram Control -->
                         <div class="changelog-entry">
                             <div class="changelog-version">
