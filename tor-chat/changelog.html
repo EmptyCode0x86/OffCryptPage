@@ -7,9 +7,9 @@
 
     <title>OffCode Tor Chat: Changelog &amp; Update History</title>
     <meta name="description"
-        content="OffCode Tor Chat changelog: Server Manager rooms, Admin key, onion page speed, safety number, pins, and Hidden Service hardening.">
+        content="OffCode Tor Chat changelog: room boxes, delete your own messages, hide online count, and Server Manager updates.">
     <meta name="author" content="OffCrypt">
-    <meta name="last-modified" content="2026-10-19">
+    <meta name="last-modified" content="2026-12-18">
     <meta name="robots" content="noindex, follow">
 
     <meta http-equiv="X-Content-Type-Options" content="nosniff">
@@ -37,14 +37,14 @@
     <meta property="og:url" content="https://www.dev-offcode.com/tor-chat/changelog.html">
     <meta property="og:title" content="OffCode Tor Chat: Changelog">
     <meta property="og:description"
-        content="Release notes for OffCode Tor Chat: Server Manager rooms, Admin key, and Hidden Service hardening.">
+        content="Release notes for OffCode Tor Chat: lobby room boxes, delete own messages, and hide online count.">
     <meta property="og:image" content="https://www.dev-offcode.com/images/TorChat1.png">
 
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:url" content="https://www.dev-offcode.com/tor-chat/changelog.html">
     <meta name="twitter:title" content="OffCode Tor Chat: Changelog">
     <meta name="twitter:description"
-        content="Release notes for OffCode Tor Chat: Server Manager rooms, Admin key, and Hidden Service hardening.">
+        content="Release notes for OffCode Tor Chat: lobby room boxes, delete own messages, and hide online count.">
     <meta name="twitter:image" content="https://www.dev-offcode.com/images/TorChat1.png">
 
     <script type="application/ld+json">
@@ -60,7 +60,7 @@
         "releaseNotes": {
             "@type": "TechArticle",
             "headline": "OffCode Tor Chat changelog",
-            "dateModified": "2026-10-19",
+            "dateModified": "2026-12-18",
             "url": "https://www.dev-offcode.com/tor-chat/changelog.html"
         }
     }
@@ -220,9 +220,32 @@
                     <div class="changelog-intro">
                         <p>Release notes for <strong>OffCode Tor Chat</strong>: self-hosted Tor Hidden Service chat,
                             browser WebCrypto AES-GCM, SignalR relay, SQLCipher, and Server Manager.</p>
-                        <p><strong>Latest:</strong> 19 October 2026: safer Tor start and stop in Server Manager, a new guard reset option, a refreshed Windows app, plus the optional public Feed, recovery code without a room, stricter browser security, replay protection, and encryption protocol v3.</p>
+                        <p><strong>Latest:</strong> 18 December 2026: lobby room boxes in Server Manager, delete your own messages, hide the online count when you create a room, and skip the extra warning screen on a real .onion.</p>
                     </div>
 
+                        <div class="changelog-entry">
+                            <div class="changelog-version">
+                                <span class="version-tag">VER: 0.1.4</span>
+                                <span class="version-date">18/12/2026</span>
+                            </div>
+                            <div class="changelog-changes">
+                                <h3>New: Room boxes</h3>
+                                <ul>
+                                    <li><strong>Lobby headings:</strong> Public rooms on the website can sit under headings, not one long list. The default heading is <strong>Public rooms</strong>. You set this up in Server Manager → Chat settings.</li>
+                                    <li><strong>Your own headings:</strong> Rename the default heading, and add extra ones (up to 12). Visitors cannot add headings. Hidden rooms never appear in these lists.</li>
+                                    <li><strong>Who can create rooms here:</strong> Each heading has <strong>Guests can create rooms here</strong>. If you turn it off, only you (from Server Manager) can put new public rooms in that group. People can still join rooms that are already there.</li>
+                                    <li><strong>Create room on the website:</strong> The category list only shows headings where guests are allowed to create. If none are allowed, they cannot create a public room on the site. Hidden rooms still work as before. The global <strong>Disable Room Creation</strong> switch still blocks all website creates.</li>
+                                    <li><strong>Removing a heading:</strong> Rooms are not deleted. They move back under the default heading, and people stay in chat.</li>
+                                </ul>
+
+                                <h3>Chat</h3>
+                                <ul>
+                                    <li><strong>Delete your own message:</strong> Right-click a message you sent (or Shift+F10 / long-press) and choose <strong>Delete message</strong>. It disappears for everyone in the room and is not kept in history. If that message was pinned, the pin is removed too. After you reload the page you get a new identity for this visit, so you cannot delete older messages from a previous visit. Copies people already saved (or screenshots) are not taken back.</li>
+                                    <li><strong>Hide online count:</strong> When you create a room you can tick <strong>Hide online count</strong>. Others then do not see how many people are in the room (lobby list, join notice, and the in-room counter). Join and leave lines still show names. You (the creator) and Server Manager still see the real number. This is chosen at create time; it is not a later Settings toggle.</li>
+                                    <li><strong>Straight into the lobby:</strong> If you open the real .onion in Tor Browser (or the chat on your own computer), you no longer get an extra warning page with Continue. The lobby opens on its own. Random websites and browsers without encryption support are still blocked.</li>
+                                </ul>
+                            </div>
+                        </div>
 
                         <div class="changelog-entry">
                             <div class="changelog-version">
