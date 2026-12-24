@@ -48,7 +48,7 @@
     <link rel="preload" href="../assets/css/styles-automation.css?v=3.1.8" as="style">
     <link rel="preload" href="../assets/css/styles-at-extras.css?v=3.3.1" as="style">
     <link rel="preload" href="../assets/css/gallery-simple.css?v=3.0.2" as="style">
-    <link rel="preload" href="images/RemoteControl1.png" as="image">
+    <link rel="preload" href="images/RemotControlManager.png" as="image">
 
     <!-- Core Web Vitals optimization -->
     <meta name="theme-color" content="#c45c26">
@@ -290,7 +290,7 @@
                 <h1 class="at-hero__title">Web Remote Control System</h1>
                 <p class="at-hero__subtitle">Free &amp; self-hosted Windows device management</p>
                 <div class="at-hero__rule" aria-hidden="true"></div>
-                <p class="at-hero__lead">The Web Remote Control System is a <strong>completely free</strong>, <strong>self-hosted</strong>, web-based remote control for Windows. A lightweight Windows Agent pairs with a Blazor dashboard so you can live-stream the desktop, send mouse and keyboard input, move files, open a remote terminal, and manage processes from any browser.</p>
+                <p class="at-hero__lead">The Web Remote Control System is a <strong>completely free</strong>, <strong>self-hosted</strong>, web-based remote control for Windows. A lightweight Windows Agent pairs with a Blazor dashboard so you can live-stream the desktop, send mouse and keyboard input, move files, open a remote terminal, and manage processes from any browser. You can even remotely control Android phones from the same dashboard.</p>
                 <p class="at-hero__body"><strong>AES-256 GCM Encryption:</strong> All sensitive payloads between Agent and Backend are encrypted end-to-end. A dedicated <strong>Server Manager</strong> generates cryptographic Master Keys and embeds them into Agent executables for zero-configuration deployment.</p>
                 <p class="at-hero__body"><strong>Live Stream &amp; Interactive Control:</strong> Real-time visual feed of the remote desktop in your browser with precision mouse and keyboard input via optimized SignalR.</p>
                 <p class="at-hero__body"><strong>Server Manager &amp; Deployment:</strong> One-click launch for backend and frontend, automatic path detection, and customized agent stub generation pre-configured for your instance.</p>
@@ -301,6 +301,7 @@
                 </div>
                 <div class="at-hero__chips">
                     <span class="at-chip"><span class="at-icon at-icon--monitor" aria-hidden="true"></span> Live Screen Control</span>
+                    <span class="at-chip"><span class="at-icon at-icon--phone" aria-hidden="true"></span> Android Remote Control</span>
                     <span class="at-chip"><span class="at-icon at-icon--folder" aria-hidden="true"></span> Streaming Transfers</span>
                     <span class="at-chip"><span class="at-icon at-icon--cpu" aria-hidden="true"></span> Task Manager</span>
                     <span class="at-chip"><span class="at-icon at-icon--lock" aria-hidden="true"></span> AES-256 GCM</span>
@@ -328,29 +329,38 @@
                     <div class="features-carousel-track" id="rc-pictures-track" role="region"
                         aria-roledescription="carousel" aria-label="Web Remote Control screenshots" tabindex="0">
 
-                    <figure class="at-feature-card screenshot-card image-card" data-image="images/RemoteControl1.png" data-title="Remote Control Session" data-desc="Live streaming and interactive remote control in action">
+                    <figure class="at-feature-card screenshot-card image-card" data-image="images/RemotControlManager.png" data-title="Server Manager Connection" data-desc="Start frontend, backend, optional nginx, Tor, and agent builds from the Connection tab">
                         <div class="screenshot-frame">
-                            <img src="images/RemoteControl1.png" data-full="images/RemoteControl1.png" alt="Remote Control Live Stream interface" loading="lazy" decoding="async">
+                            <img src="images/RemotControlManager.png" data-full="images/RemotControlManager.png" alt="Server Manager Connection tab" loading="lazy" decoding="async">
                         </div>
-                        <figcaption>Remote Control Session
+                        <figcaption>Server Manager Connection
                             <span class="screenshot-zoom-hint">Click to enlarge</span>
                         </figcaption>
                     </figure>
 
-                    <figure class="at-feature-card screenshot-card image-card" data-image="images/DeviceHistory.png" data-title="Device History" data-desc="See previously connected devices with names and status for faster reconnection">
+                    <figure class="at-feature-card screenshot-card image-card" data-image="images/RemoteControl1.png" data-title="Server Manager Settings" data-desc="Project path, load and save, and in-app release notes">
                         <div class="screenshot-frame">
-                            <img src="images/DeviceHistory.png" data-full="images/DeviceHistory.png" alt="Remote Control Device History interface" loading="lazy" decoding="async">
+                            <img src="images/RemoteControl1.png" data-full="images/RemoteControl1.png" alt="Server Manager Settings tab" loading="lazy" decoding="async">
                         </div>
-                        <figcaption>Device History
+                        <figcaption>Server Manager Settings
                             <span class="screenshot-zoom-hint">Click to enlarge</span>
                         </figcaption>
                     </figure>
 
-                    <figure class="at-feature-card screenshot-card image-card" data-image="images/Dashboardlock.png" data-title="Dashboard Lock" data-desc="Secure your control panel with optional password protection">
+                    <figure class="at-feature-card screenshot-card image-card" data-image="images/WindowsComputer.png" data-title="Dashboard &amp; Agent settings" data-desc="The dashboard home: agent settings, connected devices, and the rest of the control panel">
                         <div class="screenshot-frame">
-                            <img src="images/Dashboardlock.png" data-full="images/Dashboardlock.png" alt="Remote Control Dashboard Lock interface" loading="lazy" decoding="async">
+                            <img src="images/WindowsComputer.png" data-full="images/WindowsComputer.png" alt="Web dashboard with Agent settings and connected devices" loading="lazy" decoding="async">
                         </div>
-                        <figcaption>Dashboard Lock
+                        <figcaption>Dashboard &amp; Agent settings
+                            <span class="screenshot-zoom-hint">Click to enlarge</span>
+                        </figcaption>
+                    </figure>
+
+                    <figure class="at-feature-card screenshot-card image-card" data-image="images/AndroidRemote.png" data-title="Android Remote Control" data-desc="Control an Android phone from the same dashboard: screen, files, GPS, chat, and app blocker">
+                        <div class="screenshot-frame">
+                            <img src="images/AndroidRemote.png" data-full="images/AndroidRemote.png" alt="Android Remote Control on the web dashboard" loading="lazy" decoding="async">
+                        </div>
+                        <figcaption>Android Remote Control
                             <span class="screenshot-zoom-hint">Click to enlarge</span>
                         </figcaption>
                     </figure>
@@ -445,11 +455,20 @@
                         </figcaption>
                     </figure>
 
-                    <figure class="at-feature-card screenshot-card image-card" data-image="images/RemotControlManager.png" data-title="Server Manager Tool" data-desc="Easily manage servers, generate security keys, and build custom agents">
+                    <figure class="at-feature-card screenshot-card image-card" data-image="images/DeviceHistory.png" data-title="Device History" data-desc="See previously connected devices with names and status for faster reconnection">
                         <div class="screenshot-frame">
-                            <img src="images/RemotControlManager.png" data-full="images/RemotControlManager.png" alt="Remote Control Server Manager interface" loading="lazy" decoding="async">
+                            <img src="images/DeviceHistory.png" data-full="images/DeviceHistory.png" alt="Remote Control Device History interface" loading="lazy" decoding="async">
                         </div>
-                        <figcaption>Server Manager Tool
+                        <figcaption>Device History
+                            <span class="screenshot-zoom-hint">Click to enlarge</span>
+                        </figcaption>
+                    </figure>
+
+                    <figure class="at-feature-card screenshot-card image-card" data-image="images/Dashboardlock.png" data-title="Dashboard Lock" data-desc="Secure your control panel with optional password protection">
+                        <div class="screenshot-frame">
+                            <img src="images/Dashboardlock.png" data-full="images/Dashboardlock.png" alt="Remote Control Dashboard Lock interface" loading="lazy" decoding="async">
+                        </div>
+                        <figcaption>Dashboard Lock
                             <span class="screenshot-zoom-hint">Click to enlarge</span>
                         </figcaption>
                     </figure>
@@ -468,262 +487,274 @@
 
             
             <section id="features" class="at-section">
-                <div class="at-section__header">
+                <div class="at-section__inner">
                     <h2 class="at-section__title">Features</h2>
                     <p class="at-section__subtitle">Everything you need for self-hosted remote Windows management</p>
+
+                    <div class="product-screens">
+                        <p class="features-carousel-hint">Browse features with the arrows or by swiping</p>
+                        <div class="features-carousel" id="rc-features-carousel" data-features-carousel>
+                            <button type="button" class="features-carousel-btn prev"
+                                aria-label="Previous feature"
+                                aria-controls="rc-features-track">
+                                <span aria-hidden="true">‹</span>
+                            </button>
+                            <button type="button" class="features-carousel-btn next"
+                                aria-label="Next feature"
+                                aria-controls="rc-features-track">
+                                <span aria-hidden="true">›</span>
+                            </button>
+                            <div class="features-carousel-track" id="rc-features-track" role="region"
+                                aria-roledescription="carousel" aria-label="Web Remote Control features" tabindex="0">
+
+                                <div class="at-feature-card">
+                                    <div class="feature-icon at-icon at-icon--shield" aria-hidden="true"></div>
+                                    <h3>AES-256 GCM encryption</h3>
+                                    <p>Application-layer encryption for sensitive hub traffic so payloads stay protected end-to-end.</p>
+                                    <ul class="at-feature-list">
+                                        <li>Encrypts command and file-transfer payloads between agent, API, and dashboard</li>
+                                        <li>Large file bodies use <strong>chunked AES-256-GCM</strong> with per-transfer keys and <code>X-Transfer-Token</code> (HMAC)</li>
+                                        <li>Designed so passive packet capture does not expose secrets in clear text</li>
+                                        <li>Server Manager helps distribute keys into agent builds for your deployment</li>
+                                    </ul>
+                                </div>
+
+                                <div class="at-feature-card">
+                                    <div class="feature-icon at-icon at-icon--monitor" aria-hidden="true"></div>
+                                    <h3>Live stream &amp; remote control</h3>
+                                    <p>View the remote desktop in the browser and send mouse and keyboard input in real time.</p>
+                                    <ul class="at-feature-list">
+                                        <li>Adjustable stream quality and frame rate (up to 240 FPS)</li>
+                                        <li>Dynamic zoom controls with mouse-wheel tracking</li>
+                                        <li>Interactive control over SignalR for responsive remote desktop use</li>
+                                        <li><strong>Share Screen:</strong> Share the live stream via a secure, public link without dashboard login; set a custom expiry (hours + minutes) or <strong>No time limit</strong>; expired links are automatically invalidated</li>
+                                    </ul>
+                                </div>
+
+                                <div class="at-feature-card">
+                                    <div class="feature-icon at-icon at-icon--message" aria-hidden="true"></div>
+                                    <h3>Chat</h3>
+                                    <p>Real-time two-way chat window between the dashboard administrator and the remote agent&rsquo;s user.</p>
+                                    <ul class="at-feature-list">
+                                        <li>Messages delivered instantly over the encrypted SignalR channel</li>
+                                        <li>Customizable administrator nickname and persistent message history</li>
+                                    </ul>
+                                </div>
+
+                                <div class="at-feature-card">
+                                    <div class="feature-icon at-icon at-icon--folder" aria-hidden="true"></div>
+                                    <h3>Streaming file manager</h3>
+                                    <p>Browse drives and folders, upload and download large files without loading everything into memory.</p>
+                                    <ul class="at-feature-list">
+                                        <li>Quick paths for Desktop, Documents, Downloads, Program Files, AppData, and more</li>
+                                        <li>Drive list from the agent for fixed, removable, and network volumes</li>
+                                        <li>Optional <strong>Upload and run</strong> to open a transferred file on the agent after upload</li>
+                                        <li><strong>File Search:</strong> Search by name with wildcard and recursive subdirectory support (up to 500 results)</li>
+                                        <li>Agent HTTP legs store/transfer ciphertext (<code>.rcenc</code>); paths validated with an agent path allowlist</li>
+                                    </ul>
+                                </div>
+
+                                <div class="at-feature-card">
+                                    <div class="feature-icon at-icon at-icon--camera" aria-hidden="true"></div>
+                                    <h3>Desktop screenshot</h3>
+                                    <p>Capture a JPEG preview of the remote desktop from the control panel.</p>
+                                    <ul class="at-feature-list">
+                                        <li>Quality and resolution suited for quick diagnostics</li>
+                                        <li><strong>Close Image</strong> dismisses the preview without leaving the page</li>
+                                    </ul>
+                                </div>
+
+                                <div class="at-feature-card">
+                                    <div class="feature-icon at-icon at-icon--cpu" aria-hidden="true"></div>
+                                    <h3>Task manager, process blocker &amp; power controls</h3>
+                                    <p>Inspect running processes, block unwanted applications, and control power state remotely.</p>
+                                    <ul class="at-feature-list">
+                                        <li>Process list and termination from the web UI</li>
+                                        <li><strong>Process Blocker:</strong> Block apps by name, agent kills them instantly on startup; setting persists in the Windows Registry across reboots</li>
+                                        <li>Power controls for shutdown and restart through the dashboard workflow</li>
+                                    </ul>
+                                </div>
+
+                                <div class="at-feature-card">
+                                    <div class="feature-icon at-icon at-icon--package" aria-hidden="true"></div>
+                                    <h3>Software manager</h3>
+                                    <p>List installed applications on the agent using Windows registry data and uninstall remotely.</p>
+                                    <ul class="at-feature-list">
+                                        <li>Inventory style listing suitable for maintenance windows</li>
+                                        <li>Silent-style uninstall flow driven from the hub</li>
+                                    </ul>
+                                </div>
+
+                                <div class="at-feature-card">
+                                    <div class="feature-icon at-icon at-icon--rocket" aria-hidden="true"></div>
+                                    <h3>Remote process execution</h3>
+                                    <p>Launch commands, open files, or start programs on the agent from the dashboard.</p>
+                                    <ul class="at-feature-list">
+                                        <li>Path and arguments sent over the encrypted control channel</li>
+                                        <li>Useful for tooling, installers, and scripted maintenance</li>
+                                    </ul>
+                                </div>
+
+                                <div class="at-feature-card">
+                                    <div class="feature-icon at-icon at-icon--keyboard" aria-hidden="true"></div>
+                                    <h3>Remote terminal</h3>
+                                    <p>Fully interactive PowerShell and Command Prompt terminal directly in the web dashboard.</p>
+                                    <ul class="at-feature-list">
+                                        <li>Real-time command execution and output streaming</li>
+                                        <li>Direct access to the remote command line</li>
+                                    </ul>
+                                </div>
+
+                                <div class="at-feature-card">
+                                    <div class="feature-icon at-icon at-icon--clipboard" aria-hidden="true"></div>
+                                    <h3>Script manager</h3>
+                                    <p>Built-in code editor to write, save, and execute scripts on remote agent machines.</p>
+                                    <ul class="at-feature-list">
+                                        <li>Supports Python, PowerShell, Batch, and VBScript</li>
+                                        <li>Scripts saved in browser&rsquo;s local storage for easy reuse</li>
+                                        <li><strong>Scheduled Script Execution:</strong> Set specific dates and times for scripts to run automatically</li>
+                                        <li><strong>Job-based tracking:</strong> Agent keeps running and completed scripts in memory; close the browser and resume; output is preserved</li>
+                                        <li><strong>Stop Script:</strong> Safely and asynchronously terminate a running script at any time</li>
+                                        <li><strong>Output window:</strong> Output opens in its own browser window with a button to save the text as a file</li>
+                                    </ul>
+                                </div>
+
+                                <div class="at-feature-card">
+                                    <div class="feature-icon at-icon at-icon--monitor" aria-hidden="true"></div>
+                                    <h3>Computer info &amp; telemetry</h3>
+                                    <p>Hardware, OS, network, and runtime details streamed from the agent.</p>
+                                    <ul class="at-feature-list">
+                                        <li>CPU, memory, OS build, and related system signals</li>
+                                        <li>Helps verify which machine you are managing in multi-device setups</li>
+                                        <li><strong>Startup Programs Remove:</strong> Delete registry entries (<code>HKCU</code> / <code>HKLM</code>) or startup folder shortcuts directly from the dashboard; result reported as a toast notification</li>
+                                    </ul>
+                                </div>
+
+                                <div class="at-feature-card">
+                                    <div class="feature-icon at-icon at-icon--scroll" aria-hidden="true"></div>
+                                    <h3>Device history</h3>
+                                    <p>See previously connected devices with names and status for faster reconnection.</p>
+                                </div>
+
+                                <div class="at-feature-card">
+                                    <div class="feature-icon at-icon at-icon--lock" aria-hidden="true"></div>
+                                    <h3>Dashboard lock (optional)</h3>
+                                    <p>Optional password gate for the web dashboard with secure password storage on the server, so only authorized operators can open the control panel.</p>
+                                    <ul class="at-feature-list">
+                                        <li>Cookie session for the Blazor UI plus short-lived JWT for SignalR and protected APIs</li>
+                                        <li>Lock settings include a <strong>Dashboard</strong> shortcut back to the devices view</li>
+                                        <li>Agent file-transfer endpoints can remain callable while admin routes stay protected</li>
+                                    </ul>
+                                </div>
+
+                                <div class="at-feature-card">
+                                    <div class="feature-icon at-icon at-icon--trash" aria-hidden="true"></div>
+                                    <h3>Remove agent</h3>
+                                    <p>Disconnect a device and trigger remote removal of the agent executable on the target PC.</p>
+                                    <ul class="at-feature-list">
+                                        <li>Confirmation dialog before destructive actions</li>
+                                        <li>If the agent is offline, the request can be queued server-side and delivered on reconnect</li>
+                                    </ul>
+                                </div>
+
+                                <div class="at-feature-card">
+                                    <div class="feature-icon at-icon at-icon--radio" aria-hidden="true"></div>
+                                    <h3>Real-time device ping</h3>
+                                    <p>Live round-trip latency shown for every connected agent in the device list, updated every ~10 seconds.</p>
+                                    <ul class="at-feature-list">
+                                        <li>Color-coded RTT indicator (green / yellow / red) for at-a-glance status</li>
+                                        <li>Cleartext ping IDs only, no sensitive payload in the probe</li>
+                                    </ul>
+                                </div>
+
+                                <div class="at-feature-card">
+                                    <div class="feature-icon at-icon at-icon--phone" aria-hidden="true"></div>
+                                    <h3>Telegram notifications &amp; commands</h3>
+                                    <p>Optional Telegram bot integration for instant alerts and remote queries directly from your phone.</p>
+                                    <ul class="at-feature-list">
+                                        <li><strong>Online alert:</strong> Receive a Telegram message the moment any device comes online</li>
+                                        <li>Configure Bot Token and Chat ID from the Agent settings panel; includes BotFather setup help and a test message button</li>
+                                        <li><strong><code>/Get_info</code> command:</strong> Send the command in your Telegram chat to fetch Computer Info from an online agent; multi-device selection when several devices are connected</li>
+                                    </ul>
+                                </div>
+
+                                <div class="at-feature-card">
+                                    <div class="feature-icon at-icon at-icon--search" aria-hidden="true"></div>
+                                    <h3>Stealth mode</h3>
+                                    <p>Hide the agent's tray icon so it runs silently in the background, visible only in the Windows Task Manager.</p>
+                                    <ul class="at-feature-list">
+                                        <li>Toggle from the Agent settings panel per device</li>
+                                        <li>No system tray icon or taskbar entry, agent keeps running uninterrupted</li>
+                                    </ul>
+                                </div>
+
+                                <div class="at-feature-card">
+                                    <div class="feature-icon at-icon at-icon--wrench" aria-hidden="true"></div>
+                                    <h3>Server manager</h3>
+                                    <p>Desktop helper to configure ports, launch backend and frontend, and build configured agents.</p>
+                                    <ul class="at-feature-list">
+                                        <li>Independent start and stop for frontend and backend services</li>
+                                        <li>Optional logging toggle and stub generation for agents</li>
+                                        <li>Aligns development <code>.env</code> and keys with your projects</li>
+                                        <li><strong>In-app Changelog:</strong> Built-in viewer for release notes and version updates</li>
+                                    </ul>
+                                </div>
+
+                                <div class="at-feature-card">
+                                    <div class="feature-icon at-icon at-icon--layers" aria-hidden="true"></div>
+                                    <h3>Tor Network Support</h3>
+                                    <p>Route agent traffic through the Tor anonymity network without port forwarding, using a persistent <code>.onion</code> Hidden Service for your BackEnd.</p>
+                                    <ul class="at-feature-list">
+                                        <li>Enable <strong>Tor connection</strong> in Server Manager to generate and host the Hidden Service locally</li>
+                                        <li>Agent stubs embed the <code>.onion</code> address and can bundle <code>TorBundle</code> / <code>tor.exe</code></li>
+                                        <li>Agents connect via Tor SOCKS5 (Long Polling); live stream may be laggy over Tor, other features remain usable</li>
+                                    </ul>
+                                </div>
+
+                                <div class="at-feature-card">
+                                    <div class="feature-icon at-icon at-icon--globe" aria-hidden="true"></div>
+                                    <h3>SignalR &amp; ASP.NET Core stack</h3>
+                                    <p>Built on ASP.NET Core, Blazor Server, SignalR, SQLite, and a Windows agent.</p>
+                                    <ul class="at-feature-list">
+                                        <li>Real-time hub for admin and agent traffic</li>
+                                        <li>Self-hosted: you control hosting, TLS termination, and network exposure</li>
+                                    </ul>
+                                </div>
+
+                            </div>
+                            <div class="features-carousel-dots" role="tablist" aria-label="Feature slides"></div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="android" class="at-section">
+                <div class="at-section__header">
+                    <h2 class="at-section__title">Android Remote Control</h2>
+                    <p class="at-section__subtitle">The same dashboard, a phone app on the device</p>
                 </div>
                 <div class="at-features">
-                        <article class="at-feature-band">
-                            <div class="at-feature-band__icon at-icon at-icon--shield" aria-hidden="true"></div>
-                            <div class="at-feature-band__content">
-                                <h3>AES-256 GCM encryption</h3>
-                                <p>Application-layer encryption for sensitive hub traffic so payloads stay protected
-                                end-to-end.</p>
-                                <ul class="at-feature-list">
-                                <li>Encrypts command and file-transfer payloads between agent, API, and dashboard</li>
-                                <li>Large file bodies use <strong>chunked AES-256-GCM</strong> with per-transfer keys and <code>X-Transfer-Token</code> (HMAC)</li>
-                                <li>Designed so passive packet capture does not expose secrets in clear text</li>
-                                <li>Server Manager helps distribute keys into agent builds for your deployment</li>
+                    <article class="at-feature-band">
+                        <div class="at-feature-band__icon at-icon at-icon--phone" aria-hidden="true"></div>
+                        <div class="at-feature-band__content">
+                            <h3>Control Android phones from the browser</h3>
+                            <p>Install OffCode Android Remote Control on the phone, tap Connect to hub, and the device
+                                shows in Connected Devices with the phone model. Build the template APK, then use
+                                Create remote agent mobile in Server Manager and sideload that APK. On Android 13 and
+                                newer, Accessibility may need Allow restricted settings in the app info page.</p>
+                            <ul class="at-feature-list">
+                                <li><strong>Live Stream:</strong> Watch the phone screen in the dashboard and tap or type on it. The phone needs screen capture and Accessibility.</li>
+                                <li><strong>Phone screenshot:</strong> When the selected device is Android, the screenshot button takes a still of the phone screen. Screen capture must be allowed.</li>
+                                <li><strong>File Manager:</strong> Browse folders, upload, and download files. The phone needs All files access. You can open Internal storage, Downloads, DCIM, Documents, Pictures, Movies, and the app files folder.</li>
+                                <li><strong>Track GPS:</strong> Track GPS on an Android device opens a map. Location updates while that page is open. Windows devices do not show this button.</li>
+                                <li><strong>Location button:</strong> The Android app has Enable location (GPS). Tap it to allow location for Track GPS. If the phone no longer shows the popup, the app opens the permission page. The button shows Location: OK when it is allowed.</li>
+                                <li><strong>App Blocker:</strong> Live Control has App Blocker for Android. You can block chosen apps all the time, or only on certain days and times. Settings stay on the phone even if you close the browser. Accessibility must be on. The remote control app itself, the home screen, and system screens are never blocked.</li>
+                                <li><strong>Chat on the phone:</strong> Open Chat on the dashboard opens Remote Chat on the Android device. If the phone cannot bring the chat to the front, a notification opens it.</li>
+                                <li><strong>Stays connected:</strong> While connected, a notification keeps the link alive when the screen turns off. If the phone kills the app, it tries to reconnect on its own until you tap Disconnect. Track GPS and File Manager can keep working with the screen off. Live Stream still needs the screen on.</li>
+                                <li><strong>Phone buttons:</strong> The app has Connect, Enable screen capture, Enable accessibility, Enable location, Enable all files access, and Info.</li>
                             </ul>
-                            </div>
-                        </article>
-                        <article class="at-feature-band at-feature-band--reverse">
-                            <div class="at-feature-band__icon at-icon at-icon--monitor" aria-hidden="true"></div>
-                            <div class="at-feature-band__content">
-                                <h3>Live stream &amp; remote control</h3>
-                                <p>View the remote desktop in the browser and send mouse and keyboard input in real time.
-                            </p>
-                                <ul class="at-feature-list">
-                                <li>Adjustable stream quality and frame rate (up to 240 FPS)</li>
-                                <li>Dynamic zoom controls with mouse-wheel tracking</li>
-                                <li>Interactive control over SignalR for responsive remote desktop use</li>
-                                <li><strong>Share Screen:</strong> Share the live stream via a secure, public link without dashboard login; set a custom expiry (hours + minutes) or <strong>No time limit</strong>: expired links are automatically invalidated</li>
-                            </ul>
-                            </div>
-                        </article>
-                        <article class="at-feature-band">
-                            <div class="at-feature-band__icon at-icon at-icon--message" aria-hidden="true"></div>
-                            <div class="at-feature-band__content">
-                                <h3>Chat</h3>
-                                <p>Real-time two-way chat window between the dashboard administrator and the remote agent&rsquo;s user.</p>
-                                <ul class="at-feature-list">
-                                <li>Messages delivered instantly over the encrypted SignalR channel</li>
-                                <li>Customizable administrator nickname and persistent message history</li>
-                            </ul>
-                            </div>
-                        </article>
-                        <article class="at-feature-band at-feature-band--reverse">
-                            <div class="at-feature-band__icon at-icon at-icon--folder" aria-hidden="true"></div>
-                            <div class="at-feature-band__content">
-                                <h3>Streaming file manager</h3>
-                                <p>Browse drives and folders, upload and download large files without loading everything
-                                into memory.</p>
-                                <ul class="at-feature-list">
-                                <li>Quick paths for Desktop, Documents, Downloads, Program Files, AppData, and more</li>
-                                <li>Drive list from the agent for fixed, removable, and network volumes</li>
-                                <li>Optional <strong>Upload and run</strong> to open a transferred file on the agent
-                                    after upload</li>
-                                <li><strong>File Search:</strong> Search by name with wildcard and recursive subdirectory support (up to 500 results)</li>
-                                <li>Agent HTTP legs store/transfer ciphertext (<code>.rcenc</code>); paths validated with an agent path allowlist</li>
-                            </ul>
-                            </div>
-                        </article>
-                        <article class="at-feature-band">
-                            <div class="at-feature-band__icon at-icon at-icon--camera" aria-hidden="true"></div>
-                            <div class="at-feature-band__content">
-                                <h3>Desktop screenshot</h3>
-                                <p>Capture a JPEG preview of the remote desktop from the control panel.</p>
-                                <ul class="at-feature-list">
-                                <li>Quality and resolution suited for quick diagnostics</li>
-                                <li><strong>Close Image</strong> dismisses the preview without leaving the page</li>
-                            </ul>
-                            </div>
-                        </article>
-                        <article class="at-feature-band at-feature-band--reverse">
-                            <div class="at-feature-band__icon at-icon at-icon--cpu" aria-hidden="true"></div>
-                            <div class="at-feature-band__content">
-                                <h3>Task manager, process blocker &amp; power controls</h3>
-                                <p>Inspect running processes, block unwanted applications, and control power state remotely.</p>
-                                <ul class="at-feature-list">
-                                <li>Process list and termination from the web UI</li>
-                                <li><strong>Process Blocker:</strong> Block apps by name, agent kills them instantly on startup; setting persists in the Windows Registry across reboots</li>
-                                <li>Power controls for shutdown and restart through the dashboard workflow</li>
-                            </ul>
-                            </div>
-                        </article>
-                        <article class="at-feature-band">
-                            <div class="at-feature-band__icon at-icon at-icon--package" aria-hidden="true"></div>
-                            <div class="at-feature-band__content">
-                                <h3>Software manager</h3>
-                                <p>List installed applications on the agent using Windows registry data and uninstall
-                                remotely.</p>
-                                <ul class="at-feature-list">
-                                <li>Inventory style listing suitable for maintenance windows</li>
-                                <li>Silent-style uninstall flow driven from the hub</li>
-                            </ul>
-                            </div>
-                        </article>
-                        <article class="at-feature-band at-feature-band--reverse">
-                            <div class="at-feature-band__icon at-icon at-icon--rocket" aria-hidden="true"></div>
-                            <div class="at-feature-band__content">
-                                <h3>Remote process execution</h3>
-                                <p>Launch commands, open files, or start programs on the agent from the dashboard.</p>
-                                <ul class="at-feature-list">
-                                <li>Path and arguments sent over the encrypted control channel</li>
-                                <li>Useful for tooling, installers, and scripted maintenance</li>
-                            </ul>
-                            </div>
-                        </article>
-                        <article class="at-feature-band">
-                            <div class="at-feature-band__icon at-icon at-icon--keyboard" aria-hidden="true"></div>
-                            <div class="at-feature-band__content">
-                                <h3>Remote terminal</h3>
-                                <p>Fully interactive PowerShell and Command Prompt terminal directly in the web dashboard.
-                            </p>
-                                <ul class="at-feature-list">
-                                <li>Real-time command execution and output streaming</li>
-                                <li>Direct access to the remote command line</li>
-                            </ul>
-                            </div>
-                        </article>
-                        <article class="at-feature-band at-feature-band--reverse">
-                            <div class="at-feature-band__icon at-icon at-icon--clipboard" aria-hidden="true"></div>
-                            <div class="at-feature-band__content">
-                                <h3>Script manager</h3>
-                                <p>Built-in code editor to write, save, and execute scripts on remote agent machines.</p>
-                                <ul class="at-feature-list">
-                                <li>Supports Python, PowerShell, Batch, and VBScript</li>
-                                <li>Scripts saved in browser&rsquo;s local storage for easy reuse</li>
-                                <li><strong>Scheduled Script Execution:</strong> Set specific dates and times for scripts to run automatically</li>
-                                <li><strong>Job-based tracking:</strong> Agent keeps running and completed scripts in memory, close the browser and resume; output is preserved</li>
-                                <li><strong>Stop Script:</strong> Safely and asynchronously terminate a running script at any time</li>
-                                <li><strong>Download Output:</strong> Save script execution output directly to a local file</li>
-                            </ul>
-                            </div>
-                        </article>
-                        <article class="at-feature-band">
-                            <div class="at-feature-band__icon at-icon at-icon--monitor" aria-hidden="true"></div>
-                            <div class="at-feature-band__content">
-                                <h3>Computer info &amp; telemetry</h3>
-                                <p>Hardware, OS, network, and runtime details streamed from the agent.</p>
-                                <ul class="at-feature-list">
-                                <li>CPU, memory, OS build, and related system signals</li>
-                                <li>Helps verify which machine you are managing in multi-device setups</li>
-                                <li><strong>Startup Programs Remove:</strong> Delete registry entries (<code>HKCU</code> / <code>HKLM</code>) or startup folder shortcuts directly from the dashboard; result reported as a toast notification</li>
-                            </ul>
-                            </div>
-                        </article>
-                        <article class="at-feature-band at-feature-band--reverse">
-                            <div class="at-feature-band__icon at-icon at-icon--scroll" aria-hidden="true"></div>
-                            <div class="at-feature-band__content">
-                                <h3>Device history</h3>
-                                <p>See previously connected devices with names and status for faster reconnection.</p>
-                                
-                            </div>
-                        </article>
-                        <article class="at-feature-band">
-                            <div class="at-feature-band__icon at-icon at-icon--lock" aria-hidden="true"></div>
-                            <div class="at-feature-band__content">
-                                <h3>Dashboard lock (optional)</h3>
-                                <p>Optional password gate for the web dashboard with secure password storage on the server,
-                                so only authorized operators can open the control panel.
-                            </p>
-                                <ul class="at-feature-list">
-                                <li>Cookie session for the Blazor UI plus short-lived JWT for SignalR and protected APIs
-                                </li>
-                                <li>Lock settings include a <strong>Dashboard</strong> shortcut back to the devices view
-                                </li>
-                                <li>Agent file-transfer endpoints can remain callable while admin routes stay protected
-                                </li>
-                            </ul>
-                            </div>
-                        </article>
-                        <article class="at-feature-band at-feature-band--reverse">
-                            <div class="at-feature-band__icon at-icon at-icon--trash" aria-hidden="true"></div>
-                            <div class="at-feature-band__content">
-                                <h3>Remove agent</h3>
-                                <p>Disconnect a device and trigger remote removal of the agent executable on the target PC.
-                            </p>
-                                <ul class="at-feature-list">
-                                <li>Confirmation dialog before destructive actions</li>
-                                <li>If the agent is offline, the request can be queued server-side and delivered on
-                                    reconnect</li>
-                            </ul>
-                            </div>
-                        </article>
-                        <article class="at-feature-band">
-                            <div class="at-feature-band__icon at-icon at-icon--radio" aria-hidden="true"></div>
-                            <div class="at-feature-band__content">
-                                <h3>Real-time device ping</h3>
-                                <p>Live round-trip latency shown for every connected agent in the device list, updated every ~10 seconds.</p>
-                                <ul class="at-feature-list">
-                                <li>Color-coded RTT indicator (green / yellow / red) for at-a-glance status</li>
-                                <li>Cleartext ping IDs only, no sensitive payload in the probe</li>
-                            </ul>
-                            </div>
-                        </article>
-                        <article class="at-feature-band at-feature-band--reverse">
-                            <div class="at-feature-band__icon at-icon at-icon--phone" aria-hidden="true"></div>
-                            <div class="at-feature-band__content">
-                                <h3>Telegram notifications &amp; commands</h3>
-                                <p>Optional Telegram bot integration for instant alerts and remote queries directly from your phone.</p>
-                                <ul class="at-feature-list">
-                                <li><strong>Online alert:</strong> Receive a Telegram message the moment any device comes online</li>
-                                <li>Configure Bot Token and Chat ID from the Agent settings panel; includes BotFather setup help and a test message button</li>
-                                <li><strong><code>/Get_info</code> command:</strong> Send the command in your Telegram chat to fetch Computer Info from an online agent; multi-device selection when several devices are connected</li>
-                            </ul>
-                            </div>
-                        </article>
-                        <article class="at-feature-band">
-                            <div class="at-feature-band__icon at-icon at-icon--search" aria-hidden="true"></div>
-                            <div class="at-feature-band__content">
-                                <h3>Stealth mode</h3>
-                                <p>Hide the agent's tray icon so it runs silently in the background, visible only in the Windows Task Manager.</p>
-                                <ul class="at-feature-list">
-                                <li>Toggle from the Agent settings panel per device</li>
-                                <li>No system tray icon or taskbar entry, agent keeps running uninterrupted</li>
-                            </ul>
-                            </div>
-                        </article>
-                        <article class="at-feature-band at-feature-band--reverse">
-                            <div class="at-feature-band__icon at-icon at-icon--wrench" aria-hidden="true"></div>
-                            <div class="at-feature-band__content">
-                                <h3>Server manager</h3>
-                                <p>Desktop helper to configure ports, launch backend and frontend, and build configured
-                                agents.</p>
-                                <ul class="at-feature-list">
-                                <li>Independent start and stop for frontend and backend services</li>
-                                <li>Optional logging toggle and stub generation for agents</li>
-                                <li>Aligns development <code>.env</code> and keys with your projects</li>
-                                <li><strong>In-app Changelog:</strong> Built-in viewer for release notes and version
-                                    updates</li>
-                            </ul>
-                            </div>
-                        </article>
-                        <article class="at-feature-band">
-                            <div class="at-feature-band__icon at-icon at-icon--layers" aria-hidden="true"></div>
-                            <div class="at-feature-band__content">
-                                <h3>Tor Network Support</h3>
-                                <p>Route agent traffic through the Tor anonymity network without port forwarding, using a
-                                persistent <code>.onion</code> Hidden Service for your BackEnd.</p>
-                                <ul class="at-feature-list">
-                                <li>Enable <strong>Tor connection</strong> in Server Manager to generate and host the Hidden Service locally</li>
-                                <li>Agent stubs embed the <code>.onion</code> address and can bundle <code>TorBundle</code> / <code>tor.exe</code></li>
-                                <li>Agents connect via Tor SOCKS5 (Long Polling); live stream may be laggy over Tor, other features remain usable</li>
-                            </ul>
-                            </div>
-                        </article>
-                        <article class="at-feature-band at-feature-band--reverse">
-                            <div class="at-feature-band__icon at-icon at-icon--globe" aria-hidden="true"></div>
-                            <div class="at-feature-band__content">
-                                <h3>SignalR &amp; ASP.NET Core stack</h3>
-                                <p>Built on ASP.NET Core, Blazor Server, SignalR, SQLite, and a Windows agent.</p>
-                                <ul class="at-feature-list">
-                                <li>Real-time hub for admin and agent traffic</li>
-                                <li>Self-hosted: you control hosting, TLS termination, and network exposure</li>
-                            </ul>
-                            </div>
-                        </article>
+                        </div>
+                    </article>
                 </div>
             </section>
 

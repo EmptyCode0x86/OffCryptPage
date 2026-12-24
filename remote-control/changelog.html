@@ -9,7 +9,7 @@
     <meta name="description"
         content="Web Remote Control System changelog, updates for the self-hosted Windows remote management stack (Blazor, ASP.NET Core, SignalR, agent).">
     <meta name="author" content="OffCrypt">
-    <meta name="last-modified" content="2026-07-11">
+    <meta name="last-modified" content="2026-12-24">
     <meta name="robots" content="noindex, follow">
 
     <meta http-equiv="X-Content-Type-Options" content="nosniff">
@@ -60,7 +60,7 @@
         "releaseNotes": {
             "@type": "TechArticle",
             "headline": "Web Remote Control System changelog",
-            "dateModified": "2026-07-11",
+            "dateModified": "2026-12-24",
             "url": "https://www.dev-offcode.com/remote-control/changelog.html"
         }
     }
@@ -218,11 +218,51 @@
                 <div class="changelog-container">
                     <div class="changelog-intro">
                         <p>Release notes for the <strong>Web Remote Control System</strong>: self-hosted ASP.NET Core
-                            backend, Blazor dashboard, SignalR hub, Windows agent, and Server Manager tooling.</p>
-                        <p><strong>Latest:</strong> VER 1.0 (July 11, 2026), Dashboard Lock hardening, CORS/rate limits, agent path guard, encrypted file transfer (chunked AES-GCM), and Tor Network support.</p>
+                            backend, Blazor dashboard, SignalR hub, Windows and Android agents, and Server Manager.</p>
+                        <p><strong>Latest:</strong> 24 December 2026: redesigned Server Manager, Android remote control features, a list of blocked Windows programs, optional nginx, and Script Manager output in a separate window.</p>
                     </div>
 
                     <div class="changelog-wrapper">
+                        <!-- VER 1.2 -->
+                        <div class="changelog-entry">
+                            <div class="changelog-version">
+                                <span class="version-tag">VER: 1.1</span>
+                                <span class="version-date">25/12/2026</span>
+                            </div>
+                            <div class="changelog-changes">
+                                <h3>Server Manager</h3>
+                                <ul>
+                                    <li><strong>New look:</strong> The whole Server Manager window has been redesigned. Connection, ports, start and stop, Tor, agent builds, and the activity log sit in a clearer dark layout.</li>
+                                    <li><strong>Open site:</strong> The button always opens the dashboard login page, not the bare home address.</li>
+                                    <li><strong>nginx is optional:</strong> The program works without nginx. If you use nginx, turn on the nginx switch, point Browse at the folder with nginx.exe, and Server Manager reads your own nginx.conf. It does not assume fixed ports. It can start nginx for you if it is not already running.</li>
+                                    <li><strong>What is this?:</strong> A help window explains nginx in plain language, says it is not required, and lets you copy a sample config. The zip from nginx.org includes a sample website file. For this program you replace that file with the reverse-proxy example.</li>
+                                </ul>
+
+                                <h3>Android remote control</h3>
+                                <ul>
+                                    <li><strong>The phone app:</strong> Install OffCode Android Remote Control on the phone. After you tap Connect to hub, the device shows in Connected Devices with the phone model.</li>
+                                    <li><strong>Build and install:</strong> Build the template APK, then use Create remote agent mobile in Server Manager. Sideload that APK. On Android 13 and newer, Accessibility may need Allow restricted settings in the app info page.</li>
+                                    <li><strong>Live Stream:</strong> Watch the phone screen in the dashboard and tap or type on it. The phone needs screen capture and Accessibility.</li>
+                                    <li><strong>Phone screenshot:</strong> When the selected device is Android, the screenshot button takes a still of the phone screen. Screen capture must be allowed.</li>
+                                    <li><strong>File Manager:</strong> Browse folders, upload, and download files. The phone needs All files access. You can open Internal storage, Downloads, DCIM, Documents, Pictures, Movies, and the app files folder.</li>
+                                    <li><strong>Track GPS:</strong> Track GPS on an Android device opens a map. Location updates while that page is open. Windows devices do not show this button.</li>
+                                    <li><strong>Location button:</strong> The Android app has Enable location (GPS). Tap it to allow location for Track GPS. If the phone no longer shows the popup, the app opens the permission page. The button shows Location: OK when it is allowed.</li>
+                                    <li><strong>App Blocker:</strong> Live Control has App Blocker for Android. You can block chosen apps all the time, or only on certain days and times. Settings stay on the phone even if you close the browser. Accessibility must be on. The remote control app itself, the home screen, and system screens are never blocked.</li>
+                                    <li><strong>Chat on the phone:</strong> Open Chat on the dashboard opens Remote Chat on the Android device. If the phone cannot bring the chat to the front, a notification opens it.</li>
+                                    <li><strong>Stays connected:</strong> While connected, a notification keeps the link alive when the screen turns off. If the phone kills the app, it tries to reconnect on its own until you tap Disconnect. Track GPS and File Manager can keep working with the screen off. Live Stream still needs the screen on.</li>
+                                    <li><strong>Phone buttons:</strong> The app has Connect, Enable screen capture, Enable accessibility, Enable location, Enable all files access, and Info.</li>
+                                </ul>
+
+                                <h3>Dashboard</h3>
+                                <ul>
+                                    <li><strong>Process Blocker list:</strong> On a Windows device you can add several program names, not just one. The agent keeps closing those programs if they start.</li>
+                                    <li><strong>Script Manager output:</strong> Output opens in its own browser window. That window has a button to save the text as a file.</li>
+                                    <li><strong>Collapsible panels:</strong> Agent settings, Connected Devices, and Device History can be folded with a chevron so the page is less crowded. Agent settings start folded. Connected Devices start open.</li>
+                                    <li><strong>Agent settings on top:</strong> Agent settings now sit above the device list.</li>
+                                </ul>
+                            </div>
+                        </div>
+
                         <!-- VER 1.0 -->
                         <div class="changelog-entry">
                             <div class="changelog-version">
