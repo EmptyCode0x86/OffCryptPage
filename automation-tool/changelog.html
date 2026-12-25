@@ -9,7 +9,7 @@
     <meta name="description"
         content="Offcode Automation Tool changelog - Track the latest updates, improvements, and new features for the Windows automation tool.">
     <meta name="author" content="OffCrypt">
-    <meta name="last-modified" content="2026-03-08">
+    <meta name="last-modified" content="2026-11-20">
     <meta name="robots" content="noindex, follow">
 
     <!-- Security Headers -->
@@ -80,9 +80,9 @@
         },
         "releaseNotes": {
             "@type": "TechArticle",
-            "headline": "Offcode Automation Tool - License Security, AI Script Builder, and Stability Fixes",
+            "headline": "Offcode Automation Tool changelog — Vision agent, Script builder, and usage estimates",
             "datePublished": "2026-03-03",
-            "dateModified": "2026-03-08",
+            "dateModified": "2026-11-20",
             "url": "https://www.dev-offcode.com/automation-tool/changelog.html"
         }
     }
@@ -242,7 +242,7 @@
                 <div class="changelog-container">
                     <div class="changelog-header">
                         <h1 class="changelog-title">Changelog</h1>
-                        <p class="changelog-subtitle">Track the latest updates, improvements, and new features</p>
+                        <p class="changelog-subtitle">Offcode Automation Tool: updates, fixes, and new features</p>
                     </div>
                 </div>
             </div>
@@ -252,18 +252,87 @@
                 <div class="changelog-container">
                     <!-- Introduction Section -->
                     <div class="changelog-intro">
-                        <p>Welcome to the Offcode Automation Tool changelog! This page documents all major updates, new
-                            features, bug fixes, and improvements to our Windows automation tool. Stay informed about
-                            the latest developments in Offcode Automation Tool's journey to provide the most advanced
-                            and secure automation solution for Windows.</p>
-
-                        <p><strong>Latest Release:</strong> March 8, 2026 update introduces AI-powered features: AI
-                            Script Builder (natural language to scripts), AI Social Media post generator, AI Semantic
-                            Search fallback, UI Element Inspector (F3), a clearer UI with tab control, and security
-                            improvements.</p>
+                        <p>Release notes for <strong>Offcode Automation Tool</strong>: Script builder, Visual reader,
+                            AI Agent (Vision agent), schedules, and usage.</p>
+                        <p><strong>Latest:</strong> 20 November 2026: a full new version. New app look, AI Agent
+                            (Vision agent), rewritten Script builder, schedules with memory, and a Usage page.</p>
                     </div>
 
                     <div class="changelog-wrapper">
+                        <div class="changelog-entry">
+                            <div class="changelog-version">
+                                <span class="version-tag">New version</span>
+                                <span class="version-date">20/11/2026</span>
+                            </div>
+                            <div class="changelog-changes">
+                                <h3>New look</h3>
+                                <ul>
+                                    <li><strong>Same OffCode window as the rest of the suite:</strong> Main window, Schedules, Answers, History, trigger dialogs, and log windows use the shared title bar and card layout — not the old mixed WinForms look.</li>
+                                    <li><strong>Sidebar:</strong> Groups <strong>MANUAL AUTOMATION</strong> and <strong>AI AUTOMATION</strong>. Script → Script builder, Run → Run &amp; schedule, AI script → AI script assistant (under Script builder). About is now <strong>Updates</strong>; the in-app changelog loads from this page.</li>
+                                    <li><strong>Cards everywhere:</strong> Script builder, AI script assistant, Text list, Vision agent, Log, Settings, Run &amp; schedule, and Visual reader share the same header / sections / footer style. Log has filter, live toggle, Save, and Clear. Hotkeys sit in the sidebar under Start / Stop (collapsed by default).</li>
+                                    <li><strong>Visual reader:</strong> Scanner and Multi-region live on the tab. Script status and Visual log open in a separate window. Read/Click inside and Add region to actions work without opening that window.</li>
+                                    <li><strong>Start with Windows and tray:</strong> Optional startup and system tray. With tray on, X / Alt+F4 hide the window; Open restores it, Exit shuts down.</li>
+                                </ul>
+
+                                <h3>AI Agent (Vision agent)</h3>
+                                <ul>
+                                    <li><strong>Give a goal in plain language:</strong> The agent looks at the screen and does the clicking, typing, opening apps, and web research until the job is done. Gemini, OpenAI, Ollama, and DeepSeek. Finnish and English work the same.</li>
+                                    <li><strong>HUD:</strong> Shows the live tool, step number while thinking, your goal on a dim line, and long-running commands on a yellow line. Tools log how long they took. Overlay windows are ignored so the agent does not click itself.</li>
+                                    <li><strong>Answers:</strong> A separate window next to Start automation shows only replies to you (not tool calls). Pin, Copy, Clear, saved cards, clickable links. Left out of screenshots.</li>
+                                    <li><strong>Files:</strong> Read, write, and edit files on disk. Long files come in pages. Writes in Desktop / Documents / Downloads / app data go ahead; anywhere else you approve. It will not overwrite a file that changed since it was read.</li>
+                                    <li><strong>Commands:</strong> Run cmd, PowerShell, or Python. Dangerous commands ask first. If a command takes too long it keeps running in the background and the agent can poll the output. Stop/F2 kills leftover commands.</li>
+                                    <li><strong>Web:</strong> Search and fetch pages as readable text. Optional visit mode for real sites. You can ask a question about a page and get a short answer with the source link. DuckDuckGo can fall back to Bing.</li>
+                                    <li><strong>UI elements:</strong> List clickable controls and click by name. Short text is typed as-is; long or special text is pasted and your clipboard is restored.</li>
+                                    <li><strong>Does not get stuck as easily:</strong> Keeps a task list, tries a few real approaches, and stops if the same step repeats too many times. After a long run it still remembers the original goal.</li>
+                                    <li><strong>In a script:</strong> <code>/vision</code>, <code>/visionifnotfound</code>, and <code>/visionuntil</code> run one agent task, then the script continues. <code>/vision:textlist:</code> adds screenshot text to the Text list.</li>
+                                </ul>
+
+                                <h3>Schedules</h3>
+                                <ul>
+                                    <li><strong>Schedules window:</strong> Templates, editor (title, prompt, model, time, Once / Every day / Loop / Weekly), and cards. Duplicate and Run now on each card. Runs only while the app is open.</li>
+                                    <li><strong>Memory:</strong> A scheduled agent can see earlier runs and skip items it already reported (for example a daily news search). Keep or reset memory when you change the prompt. History is per automation.</li>
+                                    <li><strong>Date and time:</strong> Type the date and time, or use Today, Tomorrow, +1h, Now, or the calendar.</li>
+                                    <li><strong>Script queue:</strong> Each row is a start time plus a saved script. Load uses the same card picker; Browse… still opens the Windows file dialog.</li>
+                                    <li><strong>Print Screen:</strong> App windows are hidden from capture only while the agent is running. When idle, Snipping Tool shows them again.</li>
+                                </ul>
+
+                                <h3>Script builder</h3>
+                                <ul>
+                                    <li><strong>+ Add command:</strong> Searchable palette with categories and a live preview. Parameter dialogs are plain English. The palette stays open so you can add several steps. Right-click to edit, duplicate, move, or remove; drag to reorder.</li>
+                                    <li><strong>New commands:</strong> Find text on screen, PowerShell/cmd one-liners (output to clipboard), window / label / go to / if not found / stop / pause, and mouse speed separate from step delay.</li>
+                                    <li><strong>AI script assistant:</strong> More step types (Wait for text, Vision task, Text list, Focus window, Label, Go to). Optional auto-corrections. Ollama Local can cancel, times out with a clear message, and no longer dies at 120 s.</li>
+                                    <li><strong>Load and Save:</strong> Older scripts repair in memory. Edited command lines stay real commands instead of “Unknown command”. Visual reader restores the scanner box on Load without starting the script.</li>
+                                </ul>
+
+                                <h3>Models, keys, and Usage</h3>
+                                <ul>
+                                    <li><strong>Model picker:</strong> Shows USD per 1M tokens. OpenRouter free models show FREE. Keys are stored encrypted; you edit them in a masked field, not Notepad. Groq is removed. DeepSeek is a first-class provider.</li>
+                                    <li><strong>Usage:</strong> Tokens and estimated USD (Today / 7 / 30 days). New rows are priced when recorded; older rows are marked as repriced from the current table. Cache read/write are priced separately. Local Ollama counts tokens, not money. This is a catalog estimate, not your provider’s invoice.</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="changelog-entry">
+                            <div class="changelog-version">
+                                <span class="version-tag">Update</span>
+                                <span class="version-date">10/03/2026</span>
+                            </div>
+                            <div class="changelog-changes">
+                                <h3>Text list</h3>
+                                <ul>
+                                    <li><strong>Clipboard actually updates:</strong> Get text from list failed silently when the script ran in the background. The clipboard is now set on a dedicated thread with a few retries.</li>
+                                    <li><strong>No stolen focus:</strong> If the text-list window was open, the next Paste could go into that window instead of the app you meant. It is hidden for the copy, then restored.</li>
+                                    <li><strong>UI from background:</strong> Marking a line as Copied no longer risks a cross-thread crash.</li>
+                                </ul>
+
+                                <h3>AI Semantic Search</h3>
+                                <ul>
+                                    <li><strong>More elements:</strong> The UI tree sent to the AI can include up to 500 controls (was 250), so large sites are less likely to drop the button you wanted.</li>
+                                    <li><strong>Closest to the cursor:</strong> When several items share a name (for example several “Create” buttons), the AI is told to pick the one nearest the mouse, and to prefer real navigation over decorative icons.</li>
+                                </ul>
+                            </div>
+                        </div>
+
                         <!-- March 8, 2026 Update -->
                         <div class="changelog-entry">
                             <div class="changelog-version">
@@ -371,6 +440,20 @@
                             </div>
                         </div>
 
+                        <div class="changelog-entry">
+                            <div class="changelog-version">
+                                <span class="version-tag">Update</span>
+                                <span class="version-date">01–04/03/2026</span>
+                            </div>
+                            <div class="changelog-changes">
+                                <h3>Visual reader</h3>
+                                <ul>
+                                    <li><strong>Multi-region auto-scan:</strong> When multi-region mode is on, the scanner can search only inside the boxes you drew.</li>
+                                    <li><strong>Region triggers:</strong> Wait until text appears or disappears inside a drawn rectangle: <code>[REGION X WAIT: "text"]</code> and <code>[REGION X GONE: "text"]</code>.</li>
+                                </ul>
+                            </div>
+                        </div>
+
                         <!-- February 28, 2026 Update -->
                         <div class="changelog-entry">
                             <div class="changelog-version">
@@ -395,6 +478,83 @@
                                         "Auto Scan" while the Visual Reader was active. The background scanning process
                                         has been rewritten to be perfectly stable and prevent these crashes from
                                         happening.</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="changelog-entry">
+                            <div class="changelog-version">
+                                <span class="version-tag">Update</span>
+                                <span class="version-date">30/01/2026</span>
+                            </div>
+                            <div class="changelog-changes">
+                                <h3>Licensing</h3>
+                                <ul>
+                                    <li><strong>License and activation:</strong> Licenses are tied to your PC. Online activation talks to the activation service. License state is stored encrypted on Windows. Offline trial data can be embedded in the build.</li>
+                                </ul>
+
+                                <h3>Scanner</h3>
+                                <ul>
+                                    <li><strong>Multi-region:</strong> Monitor several screen areas at once, with a visual log of scanner output, mouse-lock for the cursor scanner, and a script status overlay.</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="changelog-entry">
+                            <div class="changelog-version">
+                                <span class="version-tag">Update</span>
+                                <span class="version-date">18/01/2026</span>
+                            </div>
+                            <div class="changelog-changes">
+                                <h3>Finding things on screen</h3>
+                                <ul>
+                                    <li><strong>UI Automation:</strong> Find buttons, links, menus and other controls by name, then click them with the proper Windows control action.</li>
+                                    <li><strong>Hybrid search:</strong> Combine UI Automation and OCR. You can use OCR only, UI only, or both.</li>
+                                    <li><strong>Nearest match:</strong> When the same text appears more than once, the match closest to the mouse is preferred.</li>
+                                    <li><strong>Numpad 4:</strong> Adds a text collection region.</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="changelog-entry">
+                            <div class="changelog-version">
+                                <span class="version-tag">Update</span>
+                                <span class="version-date">17/01/2026</span>
+                            </div>
+                            <div class="changelog-changes">
+                                <h3>Visual reader</h3>
+                                <ul>
+                                    <li><strong>Draw a region:</strong> Full-screen overlay to drag-select an area. A region button fills in the size for you.</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="changelog-entry">
+                            <div class="changelog-version">
+                                <span class="version-tag">Update</span>
+                                <span class="version-date">17/01/2025</span>
+                            </div>
+                            <div class="changelog-changes">
+                                <h3>Commands</h3>
+                                <ul>
+                                    <li><strong>Command system:</strong> Copy, Paste, Wait, Key press, Type, Hotkey, Click, Move, and comments in action sequences.</li>
+                                    <li><strong>Loop control:</strong> F1 starts and F2 stops (replacing F5/F6). Scanner triggers reuse the current scan results instead of starting a new OCR every time.</li>
+                                    <li><strong>Fixes:</strong> Infinite loop in find-and-click, and window filter now checks text boundaries correctly.</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="changelog-entry">
+                            <div class="changelog-version">
+                                <span class="version-tag">Update</span>
+                                <span class="version-date">17/01/2024</span>
+                            </div>
+                            <div class="changelog-changes">
+                                <h3>Early features</h3>
+                                <ul>
+                                    <li><strong>Find text:</strong> Multi-word text search on screen.</li>
+                                    <li><strong>Save and load:</strong> Action sequences as JSON.</li>
+                                    <li><strong>Hotkeys and overlay:</strong> Loop control hotkeys, cursor scanner visualization, and marker overlay.</li>
                                 </ul>
                             </div>
                         </div>
